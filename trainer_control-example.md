@@ -1,1 +1,1 @@
-[](http://i.imgur.com/JMs52bF)
+[Imgur](http://i.imgur.com/JMs52bF)
