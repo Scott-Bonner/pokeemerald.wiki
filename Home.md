@@ -9,3 +9,4 @@ This branch allows greater customization of trainer pokemon and started as [Surs
 * `PLAYER_LEVEL_OFFSET` added for auto-leveling trainer pokemon to highest level player pokemon.
 * `TrainerMonSwap` added for swapping out trainer pokemon if the player's pokemon reach a certain level, or at random.
 
+[Example Trainer](https://github.com/Scott-Bonner/pokeemerald/wiki/trainer_control-example)
