@@ -35,4 +35,4 @@ static const struct TrainerMon sParty_Calvin1[] = {
 };
 ```
 ### How MonSwap works
-The monSwap pokemon is found that is closest to the **player's** highest lvl pokemon without going over. Then a random pokemon is chosen between that monSwap pokemon and any `MON_SWAP_RANDOM` pokemon that come after it. In the above example Calvin has randomly either a Poochyena or Zigzagoon. If the player's highest level pokemon is 21 or over, Calvin has randomly either a Mightyena or Linoone.
+The monSwap pokemon is found whose `.playerLvl` is closest to the player's highest level pokemon without going over. Then a random pokemon is chosen between that monSwap pokemon and any `MON_SWAP_RANDOM` pokemon that come after it. In the above example Calvin has randomly either a Poochyena or Zigzagoon. If the player's highest level pokemon is 21 or over, Calvin has randomly either a Mightyena or Linoone.
