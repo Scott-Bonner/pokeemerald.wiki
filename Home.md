@@ -35,7 +35,7 @@ static const struct TrainerMon sParty_Calvin1[] = {
 };
 ```
 ### How TrainerMonSwap works
-A TrainerMonSwap will occur if the player's highest level pokemon is greater than or equal to `.playerLvl`. Then a random pokemon is chosen between that TrainerMonSwap pokemon and any `MON_SWAP_RANDOM` pokemon that come after it. In the above example Calvin has randomly either a Poochyena or Zigzagoon. If the player's highest level pokemon is 21 or over, Calvin has randomly either a Mightyena or Linoone.
+A `TrainerMonSwap` will occur if the player's highest level pokemon is greater than or equal to `.playerLvl`. Then a random pokemon is chosen between that `TrainerMonSwap` pokemon and any `MON_SWAP_RANDOM` pokemon that come after it. In the above example Calvin has randomly either a Poochyena or Zigzagoon. If the player's highest level pokemon is 21 or over, Calvin has randomly either a Mightyena or Linoone.
 
 ![doppler](https://user-images.githubusercontent.com/81360291/117548309-4a6cce80-b002-11eb-8980-d49b427ca588.gif)
 ![doppler2](https://user-images.githubusercontent.com/81360291/117548323-5ce70800-b002-11eb-8989-e9774b76eebd.gif)
