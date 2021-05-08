@@ -40,3 +40,4 @@ The monSwap pokemon is found whose `.playerLvl` is closest to the player's highe
 ![doppler](https://user-images.githubusercontent.com/81360291/117548309-4a6cce80-b002-11eb-8980-d49b427ca588.gif)
 ![doppler2](https://user-images.githubusercontent.com/81360291/117548323-5ce70800-b002-11eb-8989-e9774b76eebd.gif)
 
+* Constants for TrainerMon can be found in `include/constants/pokemon.h` under `// trainer_control TrainerMon`
