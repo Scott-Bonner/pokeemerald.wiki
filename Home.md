@@ -7,7 +7,7 @@ This branch allows greater customization of trainer pokemon and started as [Surs
 * Changes to ablity, nature, gender, and shininess no longer conflict witch each other.
 * `MON_MALE_TRAINERMON` and `NATURE_HARDY_TRAINERMON` added to workaround a bug.
 * `PLAYER_LEVEL_OFFSET` added for auto-leveling trainer pokemon to highest level player pokemon.
-* `TrainerMonSwap` added for swapping out trainer pokemon if the player's pokemon reach a certain level, and/or at random.
+* `TrainerMonSwap` added for swapping out trainer pokemon if the player's pokemon reach a certain level, or at random.
 ### Example
 * To change a trainer party, find the trainer's name in `src/data/trainer_parties.h`
 ```
