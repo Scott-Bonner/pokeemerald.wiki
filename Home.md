@@ -27,15 +27,26 @@ static const struct TrainerMon sParty_Calvin1[] = {
     .ball = ITEM_LUXURY_BALL,
     .nickname = _("Doppler"),
     .monSwaps = {
-        { .species = SPECIES_ZIGZAGOON, .moves = {MOVE_HIDDEN_POWER, MOVE_FRUSTRATION}, .playerLvl = MON_SWAP_RANDOM },
-        { .species = SPECIES_MIGHTYENA, .moves = {MOVE_CRUNCH, MOVE_HIDDEN_POWER, MOVE_FRUSTRATION}, .playerLvl = 21 },
-        { .species = SPECIES_LINOONE, .moves = {MOVE_BELLY_DRUM, MOVE_HIDDEN_POWER, MOVE_FRUSTRATION}, .playerLvl = MON_SWAP_RANDOM },
+        { 
+        .species = SPECIES_ZIGZAGOON, 
+        .moves = {MOVE_HIDDEN_POWER, MOVE_FRUSTRATION} 
+        },
+        { 
+        .playerLvl = 21, 
+        .species = SPECIES_MIGHTYENA, 
+        .lvl = PLAYER_LEVEL_OFFSET - 3, 
+        .moves = {MOVE_CRUNCH, MOVE_HIDDEN_POWER, MOVE_FRUSTRATION} 
+        },
+        { 
+        .species = SPECIES_LINOONE, 
+        .moves = {MOVE_BELLY_DRUM, MOVE_HIDDEN_POWER, MOVE_FRUSTRATION} 
+        },
     },
     }
 };
 ```
 ### How TrainerMonSwap works
-A `TrainerMonSwap` will occur if the player's highest level pokemon is greater than or equal to `.playerLvl`. Then a random pokemon is chosen between that `TrainerMonSwap` pokemon and any `MON_SWAP_RANDOM` pokemon that come after it. In the above example Calvin has randomly either a Poochyena or Zigzagoon. If the player's highest level pokemon is 21 or over, Calvin has randomly either a Mightyena or Linoone.
+A trainer's pokemon will be swapped out if the player's highest level pokemon is greater than or equal to a `.playerLvl` in a `TrainerMonSwap`. Then a random pokemon is chosen between that `TrainerMonSwap` pokemon and any pokemon that come after it until another `.playerLvl` is reached. In the above example Calvin has randomly either a Poochyena or Zigzagoon. If the player's highest level pokemon is lvl 21, Calvin has randomly either a lvl18 Mightyena or a lvl 21 Linoone.
 
 ![doppler](https://user-images.githubusercontent.com/81360291/117548309-4a6cce80-b002-11eb-8980-d49b427ca588.gif)
 ![doppler2](https://user-images.githubusercontent.com/81360291/117548323-5ce70800-b002-11eb-8989-e9774b76eebd.gif)
