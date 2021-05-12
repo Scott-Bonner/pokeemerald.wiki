@@ -51,4 +51,6 @@ A trainer's pokemon will be swapped out if the player's highest level pokemon is
 ![doppler](https://user-images.githubusercontent.com/81360291/117548309-4a6cce80-b002-11eb-8980-d49b427ca588.gif)
 ![doppler2](https://user-images.githubusercontent.com/81360291/117548323-5ce70800-b002-11eb-8989-e9774b76eebd.gif)
 
+* If no `.lvl` is given the level of the outer `TrainerMon` struct is used.
+* If no `.moves` is given the level-up moveset is used.
 * Constants for TrainerMon can be found in `include/constants/pokemon.h` under `// trainer_control TrainerMon`
