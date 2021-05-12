@@ -53,4 +53,5 @@ A trainer's pokemon will be swapped out if the player's highest level pokemon is
 
 * If no `.lvl` is given the level of the outer `TrainerMon` struct is used.
 * If no `.moves` is given the level-up moveset is used.
+* If no `.playerLvl` is given a pokemon is chosen at random.
 * Constants for TrainerMon can be found in `include/constants/pokemon.h` under `// trainer_control TrainerMon`
