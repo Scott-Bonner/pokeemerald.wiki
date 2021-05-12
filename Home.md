@@ -10,6 +10,7 @@ This branch allows greater customization of trainer pokemon and started as [Surs
 * `TrainerMonSwap` added for swapping out trainer pokemon if the player's pokemon reach a certain level, or at random.
 ### Example
 * To change a trainer party, find the trainer's name in `src/data/trainer_parties.h`
+* Constants for TrainerMon can be found in `include/constants/pokemon.h` under `// trainer_control TrainerMon`
 ```
 static const struct TrainerMon sParty_Calvin1[] = {
     {
@@ -54,4 +55,3 @@ A trainer's pokemon will be swapped out if the player's highest level pokemon is
 * If no `.lvl` is given the level of the outer `TrainerMon` struct is used.
 * If no `.moves` is given the level-up moveset is used.
 * If no `.playerLvl` is given a pokemon is chosen at random.
-* Constants for TrainerMon can be found in `include/constants/pokemon.h` under `// trainer_control TrainerMon`
